@@ -28,7 +28,7 @@ class MainActivity:AppCompatActivity(){
   findViewById<Button>(R.id.themeButton).setOnClickListener{prefs.edit().putBoolean("light",!prefs.getBoolean("light",false)).apply();recreate()}
   val lang=findViewById<Button>(R.id.languageButton);lang.text=if(prefs.getString("lang","en")=="ru")"RU" else "EN"
   lang.setOnClickListener{val n=if(prefs.getString("lang","en")=="ru")"en" else "ru";prefs.edit().putString("lang",n).apply();AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(n))}
-  spinner(R.id.qualitySpinner,listOf(getString(R.string.native),getString(R.string.qhd),getString(R.string.uhd)))
+  spinner(R.id.qualitySpinner,listOf(getString(R.string.resolution_native),getString(R.string.qhd),getString(R.string.uhd)))
   spinner(R.id.fpsSpinner,listOf("30","60","90","120"),1)
   spinner(R.id.codecSpinner,listOf("H.265 / HEVC","H.264 / AVC"))
   spinner(R.id.audioSpinner,listOf(getString(R.string.sound_off),getString(R.string.system_audio),getString(R.string.microphone),getString(R.string.system_mic)))

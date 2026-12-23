@@ -1,7 +1,7 @@
 <resources>
 <string name="app_name">ScReSp</string><string name="start">Начать запись</string><string name="stop">Стоп</string>
 <string name="pause">Пауза</string><string name="resume">Продолжить</string><string name="quality">Разрешение</string>
-<string name="native">Родное разрешение</string><string name="qhd">2K QHD</string><string name="uhd">4K UHD</string>
+<string name="resolution_native">Родное разрешение</string><string name="qhd">2K QHD</string><string name="uhd">4K UHD</string>
 <string name="fps">Частота кадров</string><string name="codec">Видеокодек</string><string name="sound">Источник звука</string>
 <string name="sound_off">Без звука</string><string name="system_audio">Звук системы</string><string name="microphone">Микрофон</string>
 <string name="system_mic">Система + микрофон</string><string name="theme">Тема</string><string name="language">Язык</string>
