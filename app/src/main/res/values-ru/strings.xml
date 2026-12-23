@@ -1,0 +1,21 @@
+<resources>
+<string name="app_name">ScReSp</string><string name="start">Начать запись</string><string name="stop">Стоп</string>
+<string name="pause">Пауза</string><string name="resume">Продолжить</string><string name="quality">Разрешение</string>
+<string name="native">Родное разрешение</string><string name="qhd">2K QHD</string><string name="uhd">4K UHD</string>
+<string name="fps">Частота кадров</string><string name="codec">Видеокодек</string><string name="sound">Источник звука</string>
+<string name="sound_off">Без звука</string><string name="system_audio">Звук системы</string><string name="microphone">Микрофон</string>
+<string name="system_mic">Система + микрофон</string><string name="theme">Тема</string><string name="language">Язык</string>
+<string name="author">Author: ylcraps</string><string name="debug">Диагностика разработчика</string><string name="about">О ScReSp</string>
+<string name="recording">Идёт запись</string><string name="saved">Видео сохранено в Movies/ScReByYlcraps</string>
+<string name="permission">Требуется разрешение на захват экрана.</string><string name="debug_hint">До меню разработчика осталось 3 нажатия</string>
+<string name="overlay_accessibility_description">Плавающее управление записью ScReSp</string>
+<string name="overlay_settings">Плавающая панель / Специальные возможности</string>
+<string name="audio_unavailable">Исходное приложение может запрещать захват системного звука.</string>
+<string name="extreme">Экстремальный битрейт (зависит от устройства)</string><string name="telemetry">Мониторинг в реальном времени</string>
+<string name="export_logs">Экспорт внутренних логов</string><string name="about_text">ScReSp — запись экрана от ylcraps</string>
+<string name="theme_dark">Глубокий космос</string><string name="theme_light">Дневной космос</string>
+<string name="status_idle">Готово</string><string name="status_recording">Идёт запись… Долгое нажатие «Стоп» завершает запись</string>
+<string name="overlay_enable">Включите ScReSp в настройках специальных возможностей и вернитесь сюда.</string>
+<string name="audio_permission">Для записи микрофона требуется разрешение.</string>
+<string name="codec_error">Устройство не смогло настроить выбранный профиль кодека.</string>
+</resources>

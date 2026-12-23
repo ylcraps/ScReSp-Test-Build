@@ -1,0 +1,21 @@
+<resources>
+<string name="app_name">ScReSp</string><string name="start">Start recording</string><string name="stop">Stop</string>
+<string name="pause">Pause</string><string name="resume">Resume</string><string name="quality">Resolution</string>
+<string name="native">Native screen</string><string name="qhd">2K QHD</string><string name="uhd">4K UHD</string>
+<string name="fps">Frame rate</string><string name="codec">Video codec</string><string name="sound">Audio source</string>
+<string name="sound_off">No audio</string><string name="system_audio">System audio</string><string name="microphone">Microphone</string>
+<string name="system_mic">System + microphone</string><string name="theme">Theme</string><string name="language">Language</string>
+<string name="author">Author: ylcraps</string><string name="debug">Developer diagnostics</string><string name="about">About ScReSp</string>
+<string name="recording">Recording in progress</string><string name="saved">Video saved to Movies/ScReByYlcraps</string>
+<string name="permission">Screen capture permission is required.</string><string name="debug_hint">3 more taps to open developer diagnostics</string>
+<string name="overlay_accessibility_description">ScReSp floating recording controls</string>
+<string name="overlay_settings">Floating controls / Accessibility settings</string>
+<string name="audio_unavailable">Playback capture may be blocked by the source app.</string>
+<string name="extreme">Extreme bitrate (device dependent)</string><string name="telemetry">Live telemetry</string>
+<string name="export_logs">Export internal logs</string><string name="about_text">ScReSp — screen recorder by ylcraps</string>
+<string name="theme_dark">Deep Space</string><string name="theme_light">Daylight Cosmos</string>
+<string name="status_idle">Ready</string><string name="status_recording">Recording… Long-press Stop to finish</string>
+<string name="overlay_enable">Enable ScReSp in Accessibility settings, then return here.</string>
+<string name="audio_permission">Microphone permission is required for microphone capture.</string>
+<string name="codec_error">This device could not configure the selected encoder profile.</string>
+</resources>
