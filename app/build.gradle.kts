@@ -4,7 +4,7 @@ plugins {
 }
 android {
     namespace = "com.ylcraps.scresp"
-    compileSdk = 34
+    compileSdk = 35
     defaultConfig {
         applicationId = "com.ylcraps.scresp"
         minSdk = 29
