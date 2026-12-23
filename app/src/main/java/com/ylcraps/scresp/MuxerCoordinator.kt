@@ -19,7 +19,7 @@ class MuxerCoordinator(private val muxer:MediaMuxer) {
         if(isVideo){videoTrack=id;videoReady=true}else{audioTrack=id;audioReady=true}
         maybeStart(); id
     }
-    private fun maybeStart(){ if(!started&&videoReady&&(!audioExpected||audioReady)){muxer.start();started=true;lock.notifyAll()} }
+    private fun maybeStart(){ if(!started&&videoReady&&(!audioExpected||audioReady)){muxer.start();started=true} }
     fun write(track:Int,buffer:ByteBuffer,info:MediaCodec.BufferInfo){
         synchronized(lock){ if(!started)return; muxer.writeSampleData(track,buffer,info) }
     }

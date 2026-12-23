@@ -49,11 +49,11 @@ class ScreenRecordService:Service(){
   if(Build.VERSION.SDK_INT>=26)getSystemService(NotificationManager::class.java).createNotificationChannel(NotificationChannel(channel,"ScReSp recording",NotificationManager.IMPORTANCE_LOW))
   val n=Notification.Builder(this,channel).setContentTitle("ScReSp").setContentText(getString(R.string.recording))
    .setSmallIcon(android.R.drawable.presence_video_online).setOngoing(true).build()
-  if(Build.VERSION.SDK_INT>=29)val audioNeedsMic = intentAudioNeedsMic
-   val types = ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROJECTION or
-    (if(audioNeedsMic) ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE else 0)
+  if(Build.VERSION.SDK_INT>=29){
+   val types=ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROJECTION or
+    (if(intentAudioNeedsMic) ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE else 0)
    startForeground(41,n,types)
-  else startForeground(41,n)
+  }else startForeground(41,n)
  }
  private fun startCapture(i:Intent){
   val result=i.getIntExtra(EXTRA_RESULT,Activity.RESULT_CANCELED)
